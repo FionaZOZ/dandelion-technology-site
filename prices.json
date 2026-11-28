@@ -1,0 +1,144 @@
+{
+  "studio": "Dandelion Technology",
+  "currency": "USD",
+  "runningCosts": "Running costs: hosting, text messages and AI usage are listed before you sign, so there are no surprises.",
+  "note": "\"from\" is the price of the simplest version. A fixed price is given in writing after a free call, before any work starts.",
+  "offers": [
+    {
+      "id": "landing",
+      "name": "Landing page",
+      "from": 990,
+      "fixedFee": null,
+      "note": null,
+      "unit": null,
+      "timeline": "About 1 week",
+      "scope": "One page that does one job well.",
+      "included": [
+        "Design and build",
+        "Help with the words",
+        "A contact or booking form",
+        "Works on every phone",
+        "Search basics",
+        "Privacy-friendly analytics"
+      ],
+      "whatMovesThePrice": [
+        "Extra sections",
+        "Writing every word from scratch",
+        "Connections to other tools"
+      ]
+    },
+    {
+      "id": "website",
+      "name": "Website",
+      "from": 2500,
+      "fixedFee": null,
+      "note": null,
+      "unit": null,
+      "timeline": "2–4 weeks",
+      "scope": "Up to 8 pages, help with the words, search basics and analytics.",
+      "included": [
+        "Design",
+        "Help with the words",
+        "Build",
+        "A simple way to edit text yourself, if you want one",
+        "Forms and booking",
+        "Redirects from your old site",
+        "A speed and accessibility check before launch",
+        "Hosting set up in your name"
+      ],
+      "whatMovesThePrice": [
+        "Number of pages",
+        "Moving lots of old content",
+        "More than one language",
+        "Online payments or a shop"
+      ]
+    },
+    {
+      "id": "system",
+      "name": "Custom system or web app",
+      "from": 4000,
+      "fixedFee": null,
+      "note": null,
+      "unit": null,
+      "timeline": "4–8 weeks",
+      "scope": "Order, quote, booking or operations software, built around your process.",
+      "included": [
+        "A map of your workflow",
+        "Logins for your team",
+        "The core pipeline",
+        "Admin views",
+        "Data export",
+        "Training"
+      ],
+      "whatMovesThePrice": [
+        "Number of stages and roles",
+        "Connections to accounting, SMS or email",
+        "AI steps",
+        "Moving old data in"
+      ]
+    },
+    {
+      "id": "automation",
+      "name": "AI automation",
+      "from": 500,
+      "fixedFee": null,
+      "note": "AI usage and tool subscriptions are running costs, listed before you sign.",
+      "unit": "per workflow",
+      "timeline": "1–2 weeks",
+      "scope": "One workflow, for example “customer email → draft order”, with a person approving.",
+      "included": [
+        "Mapping the task",
+        "Building and testing with your real examples",
+        "A review step",
+        "A log of what it did",
+        "A written handover"
+      ],
+      "whatMovesThePrice": [
+        "Number of steps and tools",
+        "Volume",
+        "How messy the inputs are"
+      ]
+    },
+    {
+      "id": "care",
+      "name": "Care plan",
+      "from": 49,
+      "fixedFee": null,
+      "note": null,
+      "unit": "/mo",
+      "timeline": "Monthly, cancel anytime",
+      "scope": "Updates, backups, fixes and small changes.",
+      "included": [
+        "Updates",
+        "Daily backups",
+        "Uptime checks",
+        "Small fixes",
+        "Small changes each month"
+      ],
+      "whatMovesThePrice": [
+        "Number of sites or systems",
+        "Response time",
+        "Hours included"
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery & audit",
+      "from": null,
+      "fixedFee": "$490",
+      "note": null,
+      "unit": null,
+      "timeline": "About 1 week",
+      "scope": "A paid, fixed-fee look at your site or process, with a written plan you keep.",
+      "included": [
+        "One or two calls",
+        "A written plan with priorities and rough costs",
+        "Yours to use with anyone, whether or not you hire us"
+      ],
+      "whatMovesThePrice": [
+        "How many systems or sites we look at",
+        "How deep the written plan goes"
+      ]
+    }
+  ]
+}
