@@ -30,8 +30,6 @@
   A: Probably not. Most systems start with the one process that wastes the most time. We build that first, then grow it if it earns its keep.
 - Q: Will AI send things to my customers without me?
   A: Only if you want it to. By default, AI drafts and a person approves. That’s how our glass-installer system works.
-- Q: Why is there only one case study?
-  A: Because it’s the one we can show properly. We’d rather explain one real system in depth than fill a page with logos. New ones go up when they’re real.
 - Q: Do you only work with glass or trade businesses?
   A: No. The glass system is the one we’ve published. The same parts (stages, AI drafts with a human check, alerts) fit most businesses that run on orders, quotes, bookings or email.
 - Q: I don’t have words or photos. Is that a problem?
