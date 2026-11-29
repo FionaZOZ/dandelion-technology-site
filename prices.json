@@ -2,12 +2,12 @@
   "studio": "Dandelion Technology",
   "currency": "USD",
   "runningCosts": "Running costs: hosting, text messages and AI usage are listed before you sign, so there are no surprises.",
-  "note": "\"from\" is the price of the simplest version. A fixed price is given in writing after a free call, before any work starts.",
+  "note": "\"from\" is the price of the simplest version. A fixed price is given in writing after a brief, before any work starts. No call needed.",
   "offers": [
     {
       "id": "landing",
       "name": "Landing page",
-      "from": 990,
+      "from": 399,
       "fixedFee": null,
       "note": null,
       "unit": null,
@@ -30,7 +30,7 @@
     {
       "id": "website",
       "name": "Website",
-      "from": 2500,
+      "from": 899,
       "fixedFee": null,
       "note": null,
       "unit": null,
@@ -56,7 +56,7 @@
     {
       "id": "system",
       "name": "Custom system or web app",
-      "from": 4000,
+      "from": 999,
       "fixedFee": null,
       "note": null,
       "unit": null,
@@ -80,7 +80,7 @@
     {
       "id": "automation",
       "name": "AI automation",
-      "from": 500,
+      "from": 199,
       "fixedFee": null,
       "note": "AI usage and tool subscriptions are running costs, listed before you sign.",
       "unit": "per workflow",
@@ -125,13 +125,14 @@
       "id": "discovery",
       "name": "Discovery & audit",
       "from": null,
-      "fixedFee": "$490",
+      "fixedFee": "$199",
       "note": null,
       "unit": null,
       "timeline": "About 1 week",
       "scope": "A paid, fixed-fee look at your site or process, with a written plan you keep.",
       "included": [
-        "One or two calls",
+        "A short written questionnaire",
+        "A look at your current site or tools",
         "A written plan with priorities and rough costs",
         "Yours to use with anyone, whether or not you hire us"
       ],

@@ -2,17 +2,17 @@
 
 > Independent software studio. We design and build websites, custom business software and AI automation for small businesses in the US, UK, Canada and Australia. Every price is published. Clients own the code, domain, accounts and data.
 
-## Prices (USD, "from" = simplest version; a fixed price is given in writing after a free call)
-- Landing page: from $990 — One page that does one job well. Timeline: About 1 week.
-- Website: from $2,500 — Up to 8 pages, help with the words, search basics and analytics. Timeline: 2–4 weeks.
-- Custom system or web app: from $4,000 — Order, quote, booking or operations software, built around your process. Timeline: 4–8 weeks.
-- AI automation: from $500 per workflow — One workflow, for example “customer email → draft order”, with a person approving. Timeline: 1–2 weeks. AI usage and tool subscriptions are running costs, listed before you sign.
+## Prices (USD, "from" = simplest version; a fixed price is given in writing after a brief, no call needed)
+- Landing page: from $399 — One page that does one job well. Timeline: About 1 week.
+- Website: from $899 — Up to 8 pages, help with the words, search basics and analytics. Timeline: 2–4 weeks.
+- Custom system or web app: from $999 — Order, quote, booking or operations software, built around your process. Timeline: 4–8 weeks.
+- AI automation: from $199 per workflow — One workflow, for example “customer email → draft order”, with a person approving. Timeline: 1–2 weeks. AI usage and tool subscriptions are running costs, listed before you sign.
 - Care plan: from $49/mo — Updates, backups, fixes and small changes. Timeline: Monthly, cancel anytime.
-- Discovery & audit: Fixed fee $490 — A paid, fixed-fee look at your site or process, with a written plan you keep. Timeline: About 1 week.
+- Discovery & audit: Fixed fee $199 — A paid, fixed-fee look at your site or process, with a written plan you keep. Timeline: About 1 week.
 - Running costs: hosting, text messages and AI usage are listed before you sign, so there are no surprises.
 
 ## How a project runs
-- Free 20-minute call → written scope and fixed price within 2 business days → weekly demos → launch, with fixes free for 30 days.
+- All in writing, no calls: brief → reply within one business day → written scope and fixed price with a short video walkthrough within 2 business days → a video update every Friday → launch, with fixes free for 30 days.
 - Payment: 50% to start, 50% at launch. Larger systems can be split into milestones.
 
 ## Published work
@@ -21,7 +21,7 @@
 
 ## FAQ
 - Q: What does “from” mean?
-  A: It’s the price of the simplest version. After a 20-minute call you get a fixed price in writing. That’s the price you pay.
+  A: It’s the price of the simplest version. Send a brief and you get a fixed price in writing. That’s the price you pay.
 - Q: Who owns the website or system?
   A: You do. The code, the domain, the hosting account and the data are in your name. If you leave, nothing is held back.
 - Q: Do I have to pay every month?
@@ -37,15 +37,17 @@
 - Q: I don’t have words or photos. Is that a problem?
   A: No. We help write the words, and we design without stock photos. Your site will look like your business, not a template.
 - Q: Can you work with what I already have?
-  A: Often, yes. If keeping your current tools is the better choice, we’ll say so on the call.
+  A: Often, yes. If keeping your current tools is the better choice, we’ll say so in our reply.
 - Q: How do payments work?
   A: 50% to start, 50% at launch. Larger systems can be split into milestones. Care plans are billed monthly.
 - Q: What happens after launch?
   A: We fix anything that breaks for 30 days, free. After that, a care plan ($49/mo and up) or one-off work. Your choice.
-- Q: Where are you, and when can we talk?
-  A: We work remotely with clients in the US, UK, Canada and Australia. Calls are booked in your time zone, and written updates mean nobody waits on a meeting.
+- Q: Do we need to get on a call?
+  A: No. We work remotely with clients in the US, UK, Canada and Australia, entirely in writing: your brief, our questions, the fixed price and a short video update every Friday. Nobody has to find a time across time zones, and every decision is written down.
 
 ## Contact
 - Email: hello@dandelion-technology.com
+- Prices, with a build-your-own estimate: https://dandelion-technology.com/prices/
+- About the studio: https://dandelion-technology.com/about/
 - Start a project: https://dandelion-technology.com/#start
 - Machine-readable prices: https://dandelion-technology.com/prices.json
