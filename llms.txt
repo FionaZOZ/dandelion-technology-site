@@ -15,9 +15,18 @@
 - All in writing, no calls: brief → reply within one business day → written scope and fixed price with a short video walkthrough within 2 business days → a video update every Friday → launch, with fixes free for 30 days.
 - Payment: 50% to start, 50% at launch. Larger systems can be split into milestones.
 
-## Published work
-- An order system for a custom glass and shower-door installer. https://dandelion-technology.com/work/glass-order-system/
-  Built: Order pipeline · AI sketch reading · AI inbox intake · SMS stage alerts · Drawing generator · Email in the thread. AI drafts; people confirm quotes, review email orders and send customer emails.
+## Work (each labelled: client project, our own product, or a concept build with no client)
+- Glass installer order system (Client project, Custom system + AI automation): An order system for a glass and shower-door installer. AI reads the measurement sketches and the office inbox; people make the calls. https://dandelion-technology.com/work/glass-order-system/
+  Built: Order pipeline · AI sketch reading · AI inbox intake · SMS stage alerts · Drawing generator · Email in the thread.
+- Games club member system (Client project, Membership + booking system): The back office for a games club with several locations: scan a member’s phone to open their account, seat guests from the table queue, and run the rewards shop members spend points in. https://dandelion-technology.com/work/club-member-system/
+  Built: Member QR scan · Points and rewards shop · Table bookings and queues · Leaderboards · Audit trail · Receipt printer and scanner support.
+- Student study planner (Our product, Web app + AI + subscriptions): Our own product, live on the web: it pulls a student’s deadlines from their course site and plans the study time around classes, meals and sleep. When a deadline moves, the plan repairs itself. https://dandelion-technology.com/work/study-scheduler/
+  Built: Course import · Scheduling engine · Drag-and-drop calendar · AI assistant · Reminders · Subscriptions · 5 languages · Browser extension and mobile app (in progress).
+- Cleaning company website (Concept build, Website): A website for a home-cleaning company: an instant price, a booking in three taps, and a page that loads before the visitor gives up. https://dandelion-technology.com/work/cleaning-company-website/
+  Built: Instant price · Service-area check · Three-tap booking · Automatic confirmations.
+- Maintenance request triage (Concept build, AI automation): An AI automation for a property manager: tenant messages and photos become sorted, prioritised work orders, and emergencies reach the on-call person at once. https://dandelion-technology.com/work/maintenance-request-triage/
+  Built: Message and photo reading · Urgency rules · Work-order drafts · On-call alerts · Tenant updates.
+- All work: https://dandelion-technology.com/work/
 
 ## FAQ
 - Q: What does “from” mean?
