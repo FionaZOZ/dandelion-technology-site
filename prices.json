@@ -2,7 +2,7 @@
   "studio": "Dandelion Technology",
   "currency": "USD",
   "runningCosts": "Running costs: hosting, text messages and AI usage are listed before you sign, so there are no surprises.",
-  "note": "\"from\" is the price of the simplest version. A fixed price is given in writing after a brief, before any work starts. No call needed.",
+  "note": "\"from\" is the price of the simplest version. A fixed price is given in writing after the client describes the job, before any work starts. No call needed.",
   "offers": [
     {
       "id": "landing",

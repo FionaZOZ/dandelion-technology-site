@@ -2,7 +2,7 @@
 
 > Independent software studio. We design and build websites, custom business software and AI automation for small businesses in the US, UK, Canada and Australia. Every price is published. Clients own the code, domain, accounts and data.
 
-## Prices (USD, "from" = simplest version; a fixed price is given in writing after a brief, no call needed)
+## Prices (USD, "from" = simplest version; a fixed price is given in writing after the client describes the job, no call needed)
 - Landing page: from $399 — One page that does one job well. Timeline: About 1 week.
 - Website: from $899 — Up to 8 pages, help with the words, search basics and analytics. Timeline: 2–4 weeks.
 - Custom system or web app: from $999 — Order, quote, booking or operations software, built around your process. Timeline: 4–8 weeks.
@@ -42,7 +42,7 @@
 - Q: Why are your prices lower than an agency’s?
   A: There is one engineer and nothing on top: no sales team, no account managers, no office. You pay for the build. A “from” price is the simplest version; a bigger job costs more, and the written proposal says exactly how much before anything starts.
 - Q: What does “from” mean?
-  A: It’s the price of the simplest version. Send a brief and you get a fixed price in writing. That’s the price you pay.
+  A: It’s the price of the simplest version. Tell us what you need and you get a fixed price in writing. That’s the price you pay.
 - Q: Who owns the website or system?
   A: You do. The code, the domain, the hosting account and the data are in your name. If you leave, nothing is held back.
 - Q: Do I have to pay every month?
@@ -62,9 +62,9 @@
 - Q: What happens after launch?
   A: We fix anything that breaks for 30 days, free. After that, a care plan ($49/mo and up) or one-off work. Your choice.
 - Q: Who am I dealing with, and where are you?
-  A: Dandelion Technology LLC, a US company registered in Delaware. One engineer answers your brief and builds your project. We work remotely with clients in the US, UK, Canada and Australia. Invoices are sent through Stripe, so your card details never reach us.
+  A: Dandelion Technology LLC, a US company registered in Delaware. One engineer answers your message and builds your project. We work remotely with clients in the US, UK, Canada and Australia. Invoices are sent through Stripe, so your card details never reach us.
 - Q: Do we need to get on a call?
-  A: No. We work remotely with clients in the US, UK, Canada and Australia, entirely in writing: your brief, our questions, the fixed price and a short video update every Friday. Nobody has to find a time across time zones, and every decision is written down.
+  A: No. We work remotely with clients in the US, UK, Canada and Australia, entirely in writing: your message, our questions, the fixed price and a short video update every Friday. Nobody has to find a time across time zones, and every decision is written down.
 
 ## Contact
 - Email: hello@dandelion-technology.com
