@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://dandelion-technology.com/sitemap.xml
+
 # Plain-text summary for AI assistants: /llms.txt
