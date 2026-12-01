@@ -5,11 +5,12 @@
 ## Prices (USD, "from" = simplest version; a fixed price is given in writing after the client describes the job, no call needed)
 - Landing page: from $399 — One page that does one job well. Timeline: About 1 week.
 - Website: from $899 — Up to 8 pages, help with the words, search basics and analytics. Timeline: 2–4 weeks.
-- Custom system or web app: from $999 — Order, quote, booking or operations software, built around your process. Timeline: 4–8 weeks.
+- Custom system or web app: from $999 — Order, quote, booking or operations software, built around your process. Timeline: 1–4 weeks.
 - AI automation: from $199 per workflow — One workflow, for example “customer email → draft order”, with a person approving. Timeline: 1–2 weeks. AI usage and tool subscriptions are running costs, listed before you sign.
 - Care plan: from $49/mo — Updates, backups, fixes and small changes. Timeline: Monthly, cancel anytime.
 - Discovery & audit: Fixed fee $199 — A paid, fixed-fee look at your site or process, with a written plan you keep. Timeline: About 1 week.
 - Running costs: hosting, text messages and AI usage are listed before you sign, so there are no surprises.
+- Founding-client price: our first 5 clients get 20% off the build price of a website, landing page or custom system (5 of 5 places left). The prices above are the standard prices. Automations, care plans and discovery are not discounted.
 
 ## How a project runs
 - All in writing, no calls: brief → reply within one business day → written scope and fixed price with a short video walkthrough within 2 business days → a video update every Friday → launch, with fixes free for 30 days.
@@ -43,6 +44,8 @@
   A: There is one engineer and nothing on top: no sales team, no account managers, no office. You pay for the build. A “from” price is the simplest version; a bigger job costs more, and the written proposal says exactly how much before anything starts.
 - Q: What does “from” mean?
   A: It’s the price of the simplest version. Tell us what you need and you get a fixed price in writing. That’s the price you pay.
+- Q: What is the founding-client price?
+  A: We’re a new studio, so our first 5 clients get 20% off the build price of a website, a landing page or a custom system. Single automations, care plans and the discovery fee aren’t discounted. Your written proposal shows the standard price and the discount. Once those 5 places are taken, the standard prices apply.
 - Q: Who owns the website or system?
   A: You do. The code, the domain, the hosting account and the data are in your name. If you leave, nothing is held back.
 - Q: Do I have to pay every month?

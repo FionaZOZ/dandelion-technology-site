@@ -3,11 +3,23 @@
   "currency": "USD",
   "runningCosts": "Running costs: hosting, text messages and AI usage are listed before you sign, so there are no surprises.",
   "note": "\"from\" is the price of the simplest version. A fixed price is given in writing after the client describes the job, before any work starts. No call needed.",
+  "foundingClientOffer": {
+    "percentOff": 20,
+    "places": 5,
+    "placesLeft": 5,
+    "appliesTo": [
+      "landing",
+      "website",
+      "system"
+    ],
+    "note": "Off the build price, for the first clients to accept a proposal. The \"from\" prices below are the standard prices; the proposal shows both."
+  },
   "offers": [
     {
       "id": "landing",
       "name": "Landing page",
       "from": 399,
+      "foundingFrom": 319,
       "fixedFee": null,
       "note": null,
       "unit": null,
@@ -31,6 +43,7 @@
       "id": "website",
       "name": "Website",
       "from": 899,
+      "foundingFrom": 719,
       "fixedFee": null,
       "note": null,
       "unit": null,
@@ -57,10 +70,11 @@
       "id": "system",
       "name": "Custom system or web app",
       "from": 999,
+      "foundingFrom": 799,
       "fixedFee": null,
       "note": null,
       "unit": null,
-      "timeline": "4–8 weeks",
+      "timeline": "1–4 weeks",
       "scope": "Order, quote, booking or operations software, built around your process.",
       "included": [
         "A map of your workflow",
@@ -81,6 +95,7 @@
       "id": "automation",
       "name": "AI automation",
       "from": 199,
+      "foundingFrom": null,
       "fixedFee": null,
       "note": "AI usage and tool subscriptions are running costs, listed before you sign.",
       "unit": "per workflow",
@@ -103,6 +118,7 @@
       "id": "care",
       "name": "Care plan",
       "from": 49,
+      "foundingFrom": null,
       "fixedFee": null,
       "note": null,
       "unit": "/mo",
@@ -125,6 +141,7 @@
       "id": "discovery",
       "name": "Discovery & audit",
       "from": null,
+      "foundingFrom": null,
       "fixedFee": "$199",
       "note": null,
       "unit": null,
